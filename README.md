@@ -1,4 +1,3 @@
-# file-organizer
 # File Organizer
 
 Sorts text and PDF files into folders by their content, using an LLM.
